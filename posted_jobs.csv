@@ -1,4 +1,40 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+"AI Software Engineer (Remote, Puebla)",Full-time,,1 - 2 Years,México,Advertising Services,2026-12-19,2027-03-25,"Blacksmith Agency Engineering Full time, your only job Remote (Latin America and South Africa)About The Role Blacksmith Agency is building AI into every part of how we work. As AI Software Engineer at Blacksmith, you own and ship our internal automation roadmap: production LLM and agent systems that real people on our team use every day. This is a builder role, not research. You will not train models. We hire engineers who have already shipped an LLM system to production and can walk us through it in detail: what it did, how it was built, what broke and what they changed. This is a full-time seat and it has to be your only job. What You Will Build Agents and workflows with tool use and function calling on Anthropic and Open AI, with a framework or plain APIs. Evals that prove a change made things better, and guardrails that stop a model taking a wrong or unsafe action. Integrations connecting Word Press, Figma, Google Workspace, Slack and our internal systems, including MCP servers. Internal tools that take measurable hours off delivery, sales operations and project management. What You Bring 2+ years building production software in Python or Type Script / Node. js. At least one LLM or agent system you built yourself that ran in production with real users. Hands-on tool use, evals and failure handling: validating model output, retries, human approval. REST APIs, webhooks and cloud deployment. Strong spoken English. You will talk through technical decisions on live calls with a US team. Not a fit if You freelance or contract for other clients and would keep them alongside this job. Your LLM work is demos, tutorials or chat prompting, or your focus is model training and research. How To Apply Apply in two minutes at the link, then take a short 6 minute Predictive Index assessment with the same email. Qualified applicants then do a recorded interview in English about systems they have shipped.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
+
+We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
+
+Our work sits at the intersection of:
+• Website strategy, design, and development
+• Search engine optimization built for long term compounding growth
+• Paid media tied directly to cost per acquisition and revenue
+• Analytics and reporting leadership can trust
+
+We are often brought in when:
+• A website redesign is overdue and revenue performance matters
+• SEO or PPC spend lacks accountability or clarity
+• Marketing data is inconsistent, incomplete, or unreliable
+• Internal teams need a strong external partner, not another vendor
+
+How we work:
+• Strategy before execution
+• Clear ownership and accountability
+• Fewer tools, cleaner data
+• Decisions driven by evidence, not opinions
+
+Who we work best with:
+• Teams focused on long term ROI over short term tactics
+
+Blacksmith Agency is intentionally selective.
+We are not built for churn, volume, or vanity metrics.
+
+If you are looking for:
+• A website that supports revenue, not just branding
+• Marketing channels that work together, not in silos
+• Clear answers to where growth is coming from and why
+
+That is the work we do.",https://mx.linkedin.com/jobs/view/ai-software-engineer-remote-puebla-at-blacksmith-agency-4506194735,2027-03-25,"75.000,00 MXN
+ -
+ 90.000,00 MXN"
 Entry Aero Controls NPI Engineer,Full-time,Master's Degree,1 - 2 Years,"Querétaro, Querétaro Arteaga, México",Energy Technology,2026-12-21,2027-03-25,"Job Description Summary Innovation Are you passionate about innovation? Are you excited at the opportunity to electrify and decarbonize the world? We operate with a founder's mindset. We deliver innovation with passion, speed, and courage. We continuously challenge our thinking and are empowered to dream big and take smart risks. What impact you'll make As the Aero Controls NPI Engineer, you will be an active contributor to new product introduction (NPI) for aero engines, developing and validating software for Aero gas turbine controls through simulation and engine testing. You will help build a strong technical culture centered on system expertise, customer focus, and quality, while supporting manufacturing during the NPI validation process. Job Description What you'll do Lead software development for gas turbine NPI projects, including design, documentation, validation, and commissioning Maintain and update software using lessons learned from previous designs and implementations Apply Agile software development methodologies to drive efficient and adaptive project delivery Develop and support comprehensive test plans, including system verification, validation, and customer acceptance testing Partner with project managers and customers to establish baseline schedules and expectations Support customer reviews and discussions to enhance control system solutions and user experience Build relationships with internal teams and external customers to establish credibility and trust Meet controls cost and schedule targets in collaboration with functional managers Communicate project status clearly and effectively to peers and managers What you'll bring (Basic Qualifications)Recenctly grduated (ideally no more than 2 years)Bachelor's degree in Electrical Engineering, Mechatronics, Controls Engineering, or a related Engineering or Science field recently graduated What will make you stand out You have experience with PLCs and can demonstrate PLC knowledge You have a solid understanding of control systems You bring excellent communication and presentation skills when working with stakeholders and leadership You have technical writing expertise for documentation and reporting You are someone who can independently drive projects to completion You hold a Master's degree Benefits Available to You: GE Vernova employees rise to the challenge of building a world that works. In order to meet this mission, we provide varied, competitive benefits to help support our workforce: Our Culture | GE Vernova (gecareers. com)Our compensation & benefits are designed to help you manage your personal and family needs, while rewarding high performers. We offer a robust benefits package depending on your employment status and your national requirements. A healthy, balanced lifestyle can mean different things to different people. We've created programs that support the way you live and work today. GE vernova invests to provide opportunities to grow your career by providing a path for continued on-the-job learning and development. Inclusion & Diversity At GE Vernova, we believe in the value of your unique identity, background and experiences. We are committed to fostering an inclusive culture, where everyone feels empowered to do their best work because they feel accepted, respected and that they belong. Click here to learn more: https://jobs. gecareers. com/vernova/global/en/i-d-e About GE Gas Power GE Vernova Gas Power engineers cleaner, more accessible energy that people depend on, powering growth and prosperity for people everywhere. Through relentless innovation, advanced engineering, and continuous partnership with our customers, we are helping deliver the more efficient and reliable power the world depends on today while building the energy technologies of the future. Additional Information Relocation Assistance Provided: No.",weatherly@alliweatherlyshaep.co,https://www.linkedin.com/company/gevernova,GE Vernova,https://ugc.production.linktr.ee/d8a9b631-0151-4f2c-9b28-7bda1ff3d589_gev-logo.jpeg?io=true&size=thumbnail-stack_v1_0,Energy Technology,,Public Company,https://linktree.com/gevernova,"Boston, Massachusetts","GE Vernova is a purpose-built energy technology company on a mission to electrify to thrive and decarbonize the world.
 
 It is made up of three businesses -- Power, Electrification, and Wind -- with focus on accelerating the path to more reliable, affordable, and sustainable energy, while helping our customers power economies and deliver the electricity that is vital to health, safety, security, and improved quality of life.
@@ -5517,116 +5553,3 @@ Garantizar el cumplimiento de todos los requisitos normativos, las normas de seg
 Entre 3 y 5 años de experiencia profesional en logística, gestión de la cadena de suministro u operaciones de almacén • Experiencia demostrada en gestión de existencias, coordinación del transporte y gestión de proveedores • Sólidos conocimientos de sistemas de software de logística, sistemas de gestión de almacenes y plataformas de planificación de recursos empresariales.
 Capacidad demostrada para analizar datos y utilizar la información obtenida para impulsar mejoras operativas • Excelentes habilidades organizativas y de gestión del tiempo, con capacidad para gestionar múltiples prioridades • Sólidas capacidades de liderazgo y gestión de equipos • Sólida comprensión de los principios de la cadena de suministro, las mejores prácticas y los estándares del sector • Excepcionales habilidades analíticas y de resolución de problemas
 Dominio de la suite Microsoft Office y de las herramientas de análisis de datos • Capacidad bilingüe en español e inglés (se valorará) • Conocimientos de las metodologías Lean o Six Sigma (se valorará) • Experiencia con sistemas de gestión del transporte (se valorará) • Familiaridad con los procesos de aprovisionamiento y gestión de proveedores (se valorará)",https://jobs.smartrecruiters.com/BoschGroup/744000168299399-gerente-de-logistica?oga=true,,Bosch Group,,Automotive,,,,,"Bosch was founded in Stuttgart in 1886 by Robert Bosch (1861-1942) and for more than 130 years has been distinguished by a unique corporate culture based on solid values that drive us to improve every day. Our products, present in a wide variety of fields, that contribute to improve the quality of life of millions of people.",https://jobs.smartrecruiters.com/BoschGroup/744000168299399-gerente-de-logistica,,
-Advanced Process Engineer I,Full-time,"Key Competencies
-Strong attention to detail and commitment to data accuracy.
-Excellent organizational and documentation management skills.
-Effective communication and cross-functional collaboration.
-Ability to manage multiple tasks and prioritize activities.
-Strong analytical and problem-solving skills.
-Proactive approach to identifying process gaps and improvement opportunities.
-Ability to work independently while maintaining alignment with engineering teams and stakeholders.
-Professional English communication skills, both written and verbal.
-Required Technical Skills
-SAP ECC:
-Engineering Change Master, material master data, and table mapping.
-Engineering Change Management:
-Understanding of engineering change workflows, approvals, and documentation release processes.
-Microsoft Office:
-Proficiency in Excel, Word, and Outlook.
-Microsoft SharePoint:
-Document organization, management, and version control.
-PDF Tools:
-Experience reviewing, editing, and managing technical documentation.
-Technical Documentation:
-Ability to interpret engineering drawings, specifications, and engineering change documentation.
-Preferred Technical Skills
-Windchill Product Lifecycle Management (PLM).
-SAP Variant Configuration.
-Microsoft Power BI and Power Apps.
-Microsoft Visio and Microsoft Project.
-Familiarity with HVAC products, components, and manufacturing processes.
-Experience with process mapping, Work Instructions, and continuous improvement initiatives.",Associate,"Guadalajara, Jal., Mexico",Engineering,2026-12-21,,"Business Unit:
-Bosch Home Comfort
-Partner Location:
-Norman, Oklahoma, USA
-Area:
-Engineering Change Management / Documentation Verification
-Position Overview
-The Advanced Process Engineer I will support the Engineering Change Management and Documentation Verification processes for Home Comfort products.
-The primary responsibility of this position is to ensure the accuracy, completeness, and proper release of engineering documentation, technical data, and material information throughout the Engineering Change (EC) process.
-This role requires close coordination with Design Engineering, Procurement, and other cross-functional teams to support engineering change implementation, maintain data integrity, and ensure compliance with established engineering procedures and standards.
-Key Responsibilities
-Engineering Change Management
-Review Engineering Change Requests (ECRs) and Scope of Change documentation for accuracy and completeness.
-Verify SAP Change Master Data attributes and ensure compliance with organizational standards.
-Validate Engineering Change approvers and coordinate downstream approval workflows.
-Review released part attributes and technical information for accuracy and consistency.
-Support Engineering Change implementation activities from Design Engineering release through material activation.
-Engineering Documentation & Data Management
-Verify engineering drawings and technical documents for correct naming, completeness, and proper storage in SharePoint.
-Maintain and organize engineering documentation and technical data in designated systems and repositories.
-Ensure accurate updates of engineering databases with new and revised product information.
-Support documentation verification activities to maintain engineering data integrity and traceability.
-Material & Supplier Data Management
-Process purchased-part specification requests and maintain associated technical documentation.
-Update supplier databases with new and revised technical information.
-Coordinate the release of technical information to suppliers for review.
-Notify Procurement of purchased-part specification changes requiring quotation updates.
-Support new material creation and maintenance activities using SAP Master Data Governance (MDG).
-Process Documentation & Continuous Improvement
-Assist in developing and maintaining process maps, Work Instructions, and engineering procedures.
-Identify opportunities to improve documentation accuracy, process consistency, and workflow efficiency.
-Collaborate with cross-functional teams to support timely and accurate Engineering Change releases.
-Qualifications
-Education
-Bachelor's degree in Mechanical Engineering, Industrial Engineering, Manufacturing Engineering, or a related engineering field.
-Professional Experience
-3 to 7 years of experience in engineering processes, engineering change management, technical documentation, or related engineering support activities.
-Experience working with engineering documentation, material master data, or product change processes.
-Familiarity with manufacturing environments and engineering release processes, preferably within the HVAC or Home Comfort industry.
-
-Key Competencies
-Strong attention to detail and commitment to data accuracy.
-Excellent organizational and documentation management skills.
-Effective communication and cross-functional collaboration.
-Ability to manage multiple tasks and prioritize activities.
-Strong analytical and problem-solving skills.
-Proactive approach to identifying process gaps and improvement opportunities.
-Ability to work independently while maintaining alignment with engineering teams and stakeholders.
-Professional English communication skills, both written and verbal.
-Required Technical Skills
-SAP ECC:
-Engineering Change Master, material master data, and table mapping.
-Engineering Change Management:
-Understanding of engineering change workflows, approvals, and documentation release processes.
-Microsoft Office:
-Proficiency in Excel, Word, and Outlook.
-Microsoft SharePoint:
-Document organization, management, and version control.
-PDF Tools:
-Experience reviewing, editing, and managing technical documentation.
-Technical Documentation:
-Ability to interpret engineering drawings, specifications, and engineering change documentation.
-Preferred Technical Skills
-Windchill Product Lifecycle Management (PLM).
-SAP Variant Configuration.
-Microsoft Power BI and Power Apps.
-Microsoft Visio and Microsoft Project.
-Familiarity with HVAC products, components, and manufacturing processes.
-Experience with process mapping, Work Instructions, and continuous improvement initiatives.
-
-Visa and Passport for US travel
-Team work
-Quality standards knowledge.
-Vacancy applies to the referral program.
-Get to know more about how we work at Bosch and our new open positions on our social networks:
-Facebook:
-Bosch Talento México
-Instagram:
-Bosch Campus México
-LinkedIn:
-Bosch México
-Tiktok:
-Bosch Talento México
-All of our vacancies are eligible for relocation financial support* based on internal mobility policy 0085.
-""Applicable vacancy for referral program""",https://jobs.smartrecruiters.com/BoschGroup/744000168300280-advanced-process-engineer-i?oga=true,,Bosch Group,,Mechanical Or Industrial Engineering,,,,,"Do you want beneficial technologies being shaped by your ideas? Whether in the areas of mobility solutions, consumer goods, industrial technology or energy and building technology with us, you will have the chance to improve quality of life all across the globe.",https://jobs.smartrecruiters.com/BoschGroup/744000168300280-advanced-process-engineer-i,,
