@@ -1,4 +1,40 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+"Applied AI Engineer (Remote, Puebla)",Full-time,,1 - 2 Years,México,Advertising Services,2026-12-19,2027-03-25,"Blacksmith Agency Engineering Full time, your only job Remote (Latin America and South Africa)About The Role Blacksmith Agency is building AI into every part of how we work. As Applied AI Engineer at Blacksmith, you own and ship our internal automation roadmap: production LLM and agent systems that real people on our team use every day. This is a builder role, not research. You will not train models. We hire engineers who have already shipped an LLM system to production and can walk us through it in detail: what it did, how it was built, what broke and what they changed. This is a full-time seat and it has to be your only job. What You Will Build Agents and workflows with tool use and function calling on Anthropic and Open AI, with a framework or plain APIs. Evals that prove a change made things better, and guardrails that stop a model taking a wrong or unsafe action. Integrations connecting Word Press, Figma, Google Workspace, Slack and our internal systems, including MCP servers. Internal tools that take measurable hours off delivery, sales operations and project management. What You Bring 2+ years building production software in Python or Type Script / Node. js. At least one LLM or agent system you built yourself that ran in production with real users. Hands-on tool use, evals and failure handling: validating model output, retries, human approval. REST APIs, webhooks and cloud deployment. Strong spoken English. You will talk through technical decisions on live calls with a US team. Not a fit if You freelance or contract for other clients and would keep them alongside this job. Your LLM work is demos, tutorials or chat prompting, or your focus is model training and research. How To Apply Apply in two minutes at the link, then take a short 6 minute Predictive Index assessment with the same email. Qualified applicants then do a recorded interview in English about systems they have shipped.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
+
+We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
+
+Our work sits at the intersection of:
+• Website strategy, design, and development
+• Search engine optimization built for long term compounding growth
+• Paid media tied directly to cost per acquisition and revenue
+• Analytics and reporting leadership can trust
+
+We are often brought in when:
+• A website redesign is overdue and revenue performance matters
+• SEO or PPC spend lacks accountability or clarity
+• Marketing data is inconsistent, incomplete, or unreliable
+• Internal teams need a strong external partner, not another vendor
+
+How we work:
+• Strategy before execution
+• Clear ownership and accountability
+• Fewer tools, cleaner data
+• Decisions driven by evidence, not opinions
+
+Who we work best with:
+• Teams focused on long term ROI over short term tactics
+
+Blacksmith Agency is intentionally selective.
+We are not built for churn, volume, or vanity metrics.
+
+If you are looking for:
+• A website that supports revenue, not just branding
+• Marketing channels that work together, not in silos
+• Clear answers to where growth is coming from and why
+
+That is the work we do.",https://mx.linkedin.com/jobs/view/applied-ai-engineer-remote-puebla-at-blacksmith-agency-4504130906,2027-03-25,"75.000,00 MXN
+ -
+ 90.000,00 MXN"
 Senior DevSecOps Engineer - Remote Work | REF313175,Full-time,,3 - 5 Years,"Ciudad de México, Ciudad de México, México",IT Services and IT Consulting,2026-12-16,2027-03-25,"At Baires Dev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4, 000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success. Senior Dev Sec Ops Engineer at Baires Dev In this role, you'll design the Dev Sec Ops strategy across delivery pipelines and platforms, from security gates and policies as code to software supply chain protection. You'll partner with platform and engineering leads to scale security alongside delivery. This is a chance to set how an organization ships securely. What You'll Do Design the Dev Sec Ops strategy across delivery pipelines and platforms. Define security gates and policies as code. Secure the software supply chain, including artifact signing, SBOMs, and dependency controls. Harden Kubernetes and cloud environments. Partner with platform and engineering leads to scale security alongside delivery. Mentor Dev Ops and security engineers. What We Are Looking For 5+ years of experience across Dev Ops or platform engineering and security. Proficiency in security gates and policy as code, using OPA, Kyverno, Hashi Corp Sentinel, or similar. Background in software supply chain security, including SBOMs, signing, and dependency management. Experience with Kubernetes and container security at scale. Strong automation skills in Python, Go, or Bash. Advanced proficiency in English. How we do make your work (and your life) easier: 100% remote work (from anywhere). Excellent compensation in USD or your local currency if preferred Hardware and software setup for you to work from home. Flexible hours: create your own schedule. Paid parental leaves, vacations, and national holidays. Innovative and multicultural work environment: collaborate and learn from the global Top 1% of talent. Supportive environment with mentorship, promotions, skill development, and diverse growth opportunities. Join a global team where your unique talents can truly thrive and make a significant impact! Apply now!",https://www.bairesdev.com/careers,https://www.linkedin.com/company/bairesdev,BairesDev,https://media.licdn.com/dms/image/v2/D4E0BAQGNvQASzrdL_w/company-logo_200_200/company-logo_200_200/0/1687874736484/bairesdev_logo?e=2147483647&v=beta&t=1x4m_AFUqlUMZRbye1rU_IE4xDg5VLZsJ8HB0tg4Svk,IT Services and IT Consulting,2009,Privately Held,https://www.bairesdev.com/,"San Francisco, California","BairesDev is your expert partner, working alongside you to build high-quality software — AI for the speed, top 1% engineers for the precision.
 
 We mean ""top 1%"" literally: we receive more than 2 million applications a year and hire fewer than 1% of them. That is the standard every engineer on your team has met — 4,000+ senior engineers across the Americas and the Caribbean, in 50 countries, working in your time zone.
@@ -5513,14 +5549,3 @@ Nacimos con la visión de transformar la manera en que las empresas gestionan su
 Nuestro éxito ha sido reconocido a nivel internacional por CNBC y el Foro Económico Mundial, quienes en 2024 nos destacan como una de las compañías más disruptivas e innovadoras del mundo.",https://mx.linkedin.com/jobs/view/ejecutivo-pyme-at-kapital-grupo-financiero-4504040555,2027-03-21,"1000,00 MXN
  -
  1001,00 MXN"
-Gerente Sr de Gobierno y Rendimiento,Full-time,Master's Degree,,"León, Guanajuato, México",Marketing & Communications,2026-12-18,2027-03-21,"¿Te apasiona conectar la estrategia de Tecnología con resultados tangibles para el negocio? Buscamos a una persona con visión de gobierno, liderazgo transversal y capacidad para transformar indicadores, recursos y servicios de TI en decisiones que generen valor para nuestra institución. Tu misión Liderar el gobierno y rendimiento de Tecnología, asegurando que los servicios, proyectos y procesos administrativos respondan a las necesidades institucionales, con eficiencia, calidad, control y enfoque en el servicio. Lo que harás Impulsar la planeación y el seguimiento de proyectos estratégicos, indicadores de desempeño y acuerdos de nivel de servicio (SLA). Supervisar presupuesto de inversión y gasto, activos tecnológicos y calidad de los servicios. Liderar la gestión de proveedores, contratos, renovaciones y evaluación de soluciones mediante procesos RFP. Coordinar la atención de auditorías internas, externas y regulatorias, así como los mecanismos de control y mejora. Asegurar el seguimiento del ciclo de vida tecnológico, licenciamiento y entrega de servicios; desarrollar y acompañar al equipo a cargo. Lo que buscamos Licenciatura o ingeniería afín a Tecnologías de la Información, con especialidad y título. Cinco años o más de experiencia en gobierno y estrategia de TI; gestión de servicios y desempeño; recursos financieros, activos y calidad; y proveedores y contratos. Dominio alto de COBIT e ITIL; capacidad experta en gestión de proyectos y conocimientos avanzados de Data & Analytics y Tech Delivery. Liderazgo, orientación a resultados, toma de decisiones, enfoque en el socio y servicio, comunicación e influencia.",contacto@cpm.co,https://mx.linkedin.com/company/caja-popular-mexicana,Caja Popular Mexicana,https://media.licdn.com/dms/image/v2/D560BAQG0izZO84rSqg/company-logo_200_200/company-logo_200_200/0/1709317379331/caja_popular_mexicana_logo?e=2147483647&v=beta&t=nMcD35ag7CyDCA52vxTwufWXOugzaW7cA9O-kCXeHXY,,,,https://www.cpm.coop,,"Somos una cooperativa de ahorro y préstamo, orgullosamente mexicana, cuyo motor son nuestros más de 4 millones de socios.
-
-Nos hemos consolidado como una empresa que cumple sus principios y valores, alentado el crecimiento personal y profesional de nuestros más de 6 mil colaboradores en los 26 estados del país en los que tenemos presencia.
- 
-Nuestra misión es contribuir al mejoramiento de la calidad de vida y satisfacción de nuestros socios, en apego a los principios y valores cooperativos.
-
-Deseamos consolidar nuestro liderazgo como cooperativa de ahorro y préstamo mediante soluciones financieras competitivas, personalizadas, accesibles y oportunas, que dinamicen la economía de nuestros socios y las comunidades en las que operamos.
-
-Aviso de privacidad: https://bit.ly/3icCwER",https://mx.linkedin.com/jobs/view/gerente-sr-de-gobierno-y-rendimiento-at-caja-popular-mexicana-4502586145,2027-03-21,"20.000,00 MXN
- -
- 20.000,00 MXN"
